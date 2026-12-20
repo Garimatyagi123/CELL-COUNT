@@ -1,0 +1,10 @@
+CELLCOUNT PRELOADED DEMONSTRATION DATA
+
+The demo library contains three procedurally generated synthetic microscopy-style images.
+On first Administrator creation (or by running `flask --app run.py seed-demo-data`),
+CELLCOUNT processes these images using its real analysis engine and stores 12 completed
+experiments with their parameters, measurements, masks, overlays and annotated images.
+
+These are software demonstration/validation assets, NOT real biological specimens.
+The reported counts are algorithm detections on synthetic images and are not verified
+biological cell counts or ground-truth labels.

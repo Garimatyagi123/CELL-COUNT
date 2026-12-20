@@ -1,0 +1,1 @@
+Synthetic microscopy-style sample generated for software testing only. It is not a real biological image and has no validated biological ground truth.
